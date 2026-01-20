@@ -1,0 +1,25 @@
+img{
+    width:150px;
+    height:150px;
+    background-color:pink;
+    float:left;
+}
+a{
+    color:black;
+    text-align:left;
+    margin:20px;
+    font-size:20px;
+}
+nav{
+    background-color:aqua;
+    text-align:left;
+}
+h1{
+    color:blueviolet;
+}
+section{
+    background-color:orange;
+}
+form{
+    text-align:center;
+}
